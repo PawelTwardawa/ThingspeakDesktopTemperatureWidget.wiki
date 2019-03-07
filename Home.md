@@ -1,3 +1,2 @@
 # Downloads
-[releases](/releases/latest)
-* https://github.com/PawelTwardawa/ThingspeakDesktopTemperatureWidget/releases/latest
+[Last version](https://github.com/PawelTwardawa/ThingspeakDesktopTemperatureWidget/releases/latest)
