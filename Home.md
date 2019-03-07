@@ -1,3 +1,3 @@
 # Downloads
-origin: /releases/latest
+(/releases/latest)
 * https://github.com/PawelTwardawa/ThingspeakDesktopTemperatureWidget/releases/latest
