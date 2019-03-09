@@ -10,3 +10,6 @@
 
 ## Settings
 ![widgetSettings](https://user-images.githubusercontent.com/36955413/54070650-be648e00-4262-11e9-8e83-1189e2eb8839.png)
+
+## Tray icon
+![trayIcon](https://user-images.githubusercontent.com/36955413/54070754-67f84f00-4264-11e9-90b8-69cbddad3e97.png)
